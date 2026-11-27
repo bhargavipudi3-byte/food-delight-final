@@ -1,3 +1,4 @@
+
 // Menu data (kept in JS so the site works by simply double-clicking index.html - no server needed)
 const MENU = [
     { id: 1, name: "Chicken Biryani", price: 220, category: "Main Course", veg: false, image: "biryani.jpg",
@@ -8,8 +9,8 @@ const MENU = [
       description: "Crispy vegetable patty with fresh lettuce and sauce." },
     { id: 4, name: "Masala Dosa", price: 80, category: "South Indian", veg: true, image: "dosa.jpg",
       description: "Crispy dosa served with potato masala and chutney." },
-    { id: 5, name: "Egg Ramen", price: 130, category: "Chinese", veg: true, image: "noodles.jpg",
-      description: "Delicious noodles prepared with fresh vegetables." },
+    { id: 5, name: "Egg Ramen", price: 130, category: "Chinese", veg: false, image: "noodles.jpg",
+      description: "Delicious ramen noodles prepared with egg and flavorful spices." },
     { id: 6, name: "Chocolate Brownie", price: 120, category: "Dessert", veg: true, image: "chocolate_brownie.jpg",
       description: "Soft and rich chocolate brownie." },
     { id: 7, name: "French Fries", price: 90, category: "Snacks", veg: true, image: "french_fries.jpg",
