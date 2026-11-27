@@ -8,7 +8,7 @@ const MENU = [
       description: "Crispy vegetable patty with fresh lettuce and sauce." },
     { id: 4, name: "Masala Dosa", price: 80, category: "South Indian", veg: true, image: "dosa.jpg",
       description: "Crispy dosa served with potato masala and chutney." },
-    { id: 5, name: "Veg Noodles", price: 130, category: "Chinese", veg: true, image: "noodles.jpg",
+    { id: 5, name: "Egg Ramen", price: 130, category: "Chinese", veg: true, image: "noodles.jpg",
       description: "Delicious noodles prepared with fresh vegetables." },
     { id: 6, name: "Chocolate Brownie", price: 120, category: "Dessert", veg: true, image: "chocolate_brownie.jpg",
       description: "Soft and rich chocolate brownie." },
